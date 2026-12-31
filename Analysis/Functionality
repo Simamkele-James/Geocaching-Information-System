@@ -12,7 +12,18 @@ Main Actors and their interaction:
       --> Administrator
             Manages accounts, moderates content and handles reported caches
 
-
-
   @@@@ A registered user can also be a cache owner. These are roles a user can perform, rather than necessarily separate account types.
-  
+
+
+  WHAT THE APPLICATION COULD LOOK LIKE:
+      A. Geocache discovery dashboard
+              Users can explore caches on a map, search by location and filter by difficulty
+
+      B. Geocache details
+                Each cache has a name, description, coordinates, difficulty, terrain rating and owner
+
+
+      C. Discovery logging
+              Users record whether they found a cache and can leave comments
+
+              
