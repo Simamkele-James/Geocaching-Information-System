@@ -1,0 +1,37 @@
+ ####  System(Main) Actors  ###
+
+      --> Registered user:
+              Search for caches, log discoveries and interact with other users
+
+
+      --> Cache owner:
+              Create, update and manages geocaches
+
+
+      --> Administrator
+            Manages accounts, moderates content and handles reported caches
+
+
+
+ #### Users should be able to do the following ####
+
+        1. Register and create accounts
+        2. Hide geocaches at specific geographical locations.
+        3. Browse available geocaches
+        4. Navigate to hidden geocaches using coordinates
+        5. Log their discoveries
+        6. Rate and comment on geocaches
+        7. Earn points and achievements for finding caches
+
+
+####   Rules And Restrictions     ####
+These are rules that define the conditions, restrictions and policies that govern how the system operates.
+
+      1. Only registed users may create geocaches
+      2. Only the owner of a geocache may edit or delete it.
+      3. A user may only log a particular geocache as found once
+      4. A user cannot award themselves discovery points by creating a cache.
+      5. Only administrators may suspend an account
+      6. A geocache must have valid geographical coordinates
+
+
