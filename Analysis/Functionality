@@ -1,0 +1,18 @@
+Main Actors and their interaction:
+    ####    System Actors    ###
+
+      --> Registered user:
+              Search for caches, log discoveries and interact with other users
+
+
+      --> Cache owner:
+              Create, update and manages geocaches
+
+
+      --> Administrator
+            Manages accounts, moderates content and handles reported caches
+
+
+
+  @@@@ A registered user can also be a cache owner. These are roles a user can perform, rather than necessarily separate account types.
+  
