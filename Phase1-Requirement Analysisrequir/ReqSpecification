@@ -1,0 +1,26 @@
+############### FUNCTIONAL REQUIREMENTS #################
+ID	    Requirement
+FR01	  Users can register and authenticate.
+FR02	  Users can create geocaches.
+FR03	  Users can browse available geocaches.
+FR04	  Users can view cache descriptions and geographical coordinates.
+FR05	  Users can verify discoveries using GPS proximity and a cache code.
+FR06	  Users can log verified discoveries.
+FR07	  Users can rate and comment on caches.
+FR08	  Users can report problematic caches.
+FR09	  Cache owners can update and delete their caches.
+FR10	  Administrators can moderate users and geocaches.
+FR11	  Users receive points for verified discoveries.
+FR12	  Users can earn achievements.
+
+
+
+############# BUSINESS RULES ##############
+ID	    Rule
+BR01	  Only registered users can create geocaches.
+BR02	  Only cache owners can modify or delete their own caches.
+BR03	  A discovery must pass the verification process before being recorded.
+BR04	  A user cannot claim the same cache more than once.
+BR05	  Users cannot earn discovery points from their own caches.
+BR06	  Each geocache must have a unique verification code.
+BR07	  Administrators can deactivate problematic caches.
