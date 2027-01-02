@@ -1,1 +1,32 @@
-hello
+##########################   Considered entities   ############################
+
+    USER        --->  UserId (PK), username, email, password hash, Score, Role
+
+    GEOCACHE    ---> CacheID (PK), name, description, latitude, longitude, difficulty, terrain, OwnerId (FK), SearchRadius, VerificationCode, status, dateCreated 
+
+    DISCOVERY   ---> discoveryID (PK), userID (FK), cacheID (FK), dateFound , verificationStatus
+
+    REVIEW      ---> reviewID (PK), userID (FK), cacheID(FK), rating, comment, dateSubmitted
+
+    REPORT      ---> reportID (PK), userUD (FK), cacheID (FK), reportType, descrition, reportStatus, dateReported
+
+    ACHIEVEMENT ---> achievementID (PK), achievementName, description, requiredDiscoveries
+
+    USER_ACH    ---> userID (PK, FK), achievementID (PK, FK), dateEarned
+
+
+
+#########################   Questions considered ###################################
+
+  1. Can a geocache have multiple owners, or should every geocache belong to exacltly one use?
+      == Cache should belong to exactly one user for simplicity of the project
+
+  2. Can a user review a geocache without having successfully discovered it? 
+      == Yes, a user can leave a review about how they were unsuccessfully during their actual experiences
+
+  3. If a cache owner deletes their geocache, what should happen to the historical discovery records associated with it?
+      == no don't keep the record
+
+  4. Should users be able to discovery their own geocaches, and should they receive point for doing so?
+      == No they should not be able to discovery their own geocaches and should not receive points for doing so
+    
