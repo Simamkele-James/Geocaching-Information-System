@@ -32,6 +32,8 @@
           4. Incorrect geographical coordinates.
           5. Other.
 
+          ###### A report tells the system that something might require administrative attention.
+
 
 5. How should the points and achievements system work?
       User Score = Number of Successfully Found Caches
